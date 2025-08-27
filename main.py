@@ -28,6 +28,7 @@ app.add_middleware(
 app.include_router(book_router)
 
 print("PR trigger testing take 1")
+print("PR trigger testing take 2")
 
 # Root endpoint
 @app.get("/", tags=["root"])
