@@ -27,6 +27,8 @@ app.add_middleware(
 # Include routers
 app.include_router(book_router)
 
+print("Testing changes")
+
 # Root endpoint
 @app.get("/", tags=["root"])
 async def root():
